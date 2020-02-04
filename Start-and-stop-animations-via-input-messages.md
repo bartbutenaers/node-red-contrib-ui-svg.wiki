@@ -28,6 +28,7 @@ Start from following test flow:
       "action": "start"
    }
    ```
+   In the selector, you need to specify the id of an animation element!
    A CSS selector has been used to select all animation elements, whose id starts with *'rotate_gear'*.  This means that both animations will be triggered ...
 
 
