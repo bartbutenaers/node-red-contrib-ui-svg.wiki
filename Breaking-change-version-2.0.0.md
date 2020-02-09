@@ -28,6 +28,10 @@ There are two ways to solve it:
 + You can use msg.selector (instead of msg.elementId) in your flow.  Indeed the msg.selector field now contains the value of the "Selector" columns, which was previously send in the msg.elementId.
 + You can change your flow to keep using the msg.elementId, but then you need to have a look at how the real element id looks like (compared to the selector value).
 
+## How did we end up in this situation
+
+Originally in the beta versions of this node, events could only be applied to a single SVG element (id).  Later on in version 1.x.x. we added support for CSS selectors.  At that moment we decided to keep the msg.elementId naming convention (to store the CSS selector), for backwards compatibility.  However we need to fix this now, to make sure you can benefit even more from the powerful CSS selectors in your flows...
+
 ## An example
 
 Following example explains a bit the ***difference between a (CSS) selector and the real element id***.
