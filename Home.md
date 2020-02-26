@@ -5,3 +5,4 @@ Step-by-step tutorials:
 + [Apply an event to multiple shapes using CSS selectors](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Apply-an-event-to-multiple-shapes-(using-CSS-selectors))
 + [Add an interactive light-bulb icon](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Create-interactive-light-bulb-icon)
 + [Start and stop animations via input messages](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Start-and-stop-animations-via-input-messages)
++ [Dynamically change a style attribute (like fill color)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Dynamically-change-a-style-attribute-(like-fill-color))
