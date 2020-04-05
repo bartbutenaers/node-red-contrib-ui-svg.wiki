@@ -1,6 +1,7 @@
 Although we try to avoid breaking changes, this is unfortunately always possible ...
 
 Version 2.x.x contains a change, that might disrupt flows that have been created with the 1.x.x version!
+However for existing nodes the legacy mode is enabled (see further), to keep using the old behaviour.
 
 ## What has changed
 
@@ -21,7 +22,16 @@ msg.selector  = 'path[id^="ball_"]'
 ```
 ***Summarized: the msg.elementId of the output message now contains the real element id, and not the CSS selector value anymore!***
 
-## How to solve it
+## Short term workaround - Legacy mode
+To avoid having impact on existing flows, the ***legacy mode*** is activated automatically for old nodes:
+
+![image](https://user-images.githubusercontent.com/14224149/78510112-36b5bf80-7793-11ea-9a16-e3905ed908ef.png)
+
+***When this checkbox is selected, then version 2.x.x will behave exactly like version 1.x.x.***  Which means that the msg.elementId will still contain the CSS selector instead of the real element id.
+
+However it is advised to deselect this checkbox, and fix the flow (see "Long term solutions" below).
+
+## Long term solutions
 
 There are two ways to solve it:
 
