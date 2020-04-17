@@ -1,7 +1,8 @@
 Although we try to avoid breaking changes, this is unfortunately always possible ...
 
 Version 2.x.x contains a change, that might disrupt flows that have been created with the 1.x.x version!
-However for existing nodes the legacy mode is enabled (see further), to keep using the old behaviour.
+
+***However for existing nodes the legacy mode is enabled (see further), to keep using the old behaviour.***
 
 ## What has changed
 
