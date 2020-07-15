@@ -4,7 +4,7 @@ There are different ways to provide access to an image, each with their own adva
 
 1. Use the ***absolute URL of an online image***, because such an image is public available (for all tools).  
    ```
-   <image xlink:href="https://www.roomsketcher.com/wp-content/uploads/2016/10/1-Bedroom-Floor-Plans.jpg"\>
+   <image xlink:href="https://www.roomsketcher.com/wp-content/uploads/2016/10/1-Bedroom-Floor-Plans.jpg"/>
    ```
    It is also possible to use DrawSvg to generate such an *"image"* element, by specifying the public URL as ***HREF*** property:
 
@@ -13,11 +13,22 @@ There are different ways to provide access to an image, each with their own adva
    + Advantage: public images will be visible both in the Node-RED dashboard and also in your SVG drawing editor.
    + Disadvantage: everybody on the internet has access to that image, which might be a privacy issue ...
    
-   TODO moet dit niet via httpaccess????   : You can also make local images online available in Node-RED, e.g. by using a httpIn/httpOut nodes-based flow.  
+   A local image can be stored on Dropbox or whatever public available storage...
+   Another common way to make images public accessible in Node-RED, is like this:
+
+   1. Store the image in a folder, for example:
+
+      ![Image in folder](https://user-images.githubusercontent.com/14224149/87607999-08833c80-c6ff-11ea-90fb-28f692cea29d.png)
+
+   2. Make that folder public accessible via the settings.js file:
+      ```
+      httpStatic: '/home/pi/node-red-static/', 
+      ```
+   3. Then that image will be public available via the URL of your Node-RED system: *https://<ip address of Node-RED host>:1880/background.jpg$
    
 2. Use the ***relative URL of a local image***, which is not public accessible:
    ```
-   <image xlink:href="xlink:href="/some_local_file_name"\>
+   <image xlink:href="xlink:href="/some_local_file_name"/>
    ```
    + Advantage: the local image is not visible for everybody on the world wide web.
    + Disadvantage: only the Node-RED dashboard can show the image, but it won't be visible in an SVG editor (which makes it harder to align other SVG shapes on top of it):
@@ -26,9 +37,11 @@ There are different ways to provide access to an image, each with their own adva
 
 TODO    Since both DrawSvg and the Node-RED dashboard cannot access this local path, this node will automatically convert the image to a base64 encoded URL.  That way DrawSvg and the dashboard can both display the image, and in the flow file only the local path is being stored.  The disadvantage is that you must enter the path manually in the SVG Source tab sheet.
 
+
+
 3. Load a local image and store it into the SVG drawing (as a base64 encoded data URL), which means that all the image bytes will be stored inside the SVG source (visualized by the ... in the next snippet):
    ```
-   <image xlink:href="xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD..."\>
+   <image xlink:href="xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD..."/>
    ```
    Of course it is possible to convert an image manually to base64 (e.g. using this [online converter](https://www.base64-image.de/)), but it is easier to use DrawSvg to load a local file and convert it to a base64 encoded URL:
 
