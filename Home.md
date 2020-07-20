@@ -8,3 +8,4 @@ Step-by-step tutorials:
 + [Dynamically change a style attribute (like fill color)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Dynamically-change-a-style-attribute-(like-fill-color))
 + [Use databinding to simplify the input message structure](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Use-databinding-to-simplify-the-input-message-structure)
 + [Create a reusable definition (like a LED)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Create-a-reusable-definition-(like-a-LED))
++ [Add an image to an SVG drawing](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Add-an-image-to-an-SVG-drawing)
