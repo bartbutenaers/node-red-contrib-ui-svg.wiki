@@ -14,7 +14,8 @@ There are different ways to provide access to an image, each with their own adva
    + Disadvantage: everybody on the internet has access to that image, which might be a privacy issue ...
    
    A local image can be stored on Dropbox or whatever public available storage...
-   Another common way to make images public accessible in Node-RED, is like this:
+   
+   Note that it is also possible to use the public URL a local image public, when that image has been made accessible via the Node-RED `httpStatic` setting:
 
    1. Store the image in a folder, for example:
 
@@ -24,18 +25,20 @@ There are different ways to provide access to an image, each with their own adva
       ```
       httpStatic: '/home/pi/node-red-static/', 
       ```
-   3. Then that image will be public available via the URL of your Node-RED system: *https://<ip address of Node-RED host>:1880/background.jpg$
+   3. Then that image will be public available via the URL of your Node-RED system: *https://<ip address of Node-RED host>:1880/background.jpg*
    
 2. Use the ***relative URL of a local image***, which is not public accessible:
    ```
    <image xlink:href="xlink:href="/some_local_file_name"/>
    ```
    + Advantage: the local image is not visible for everybody on the world wide web.
-   + Disadvantage: only the Node-RED dashboard can show the image, but it won't be visible in an SVG editor (which makes it harder to align other SVG shapes on top of it):
+   + Disadvantage: only the Node-RED dashboard can show the image, but it won't be visible in an SVG editor (which makes it hard to align other SVG shapes on top):
 
       ![unknown image](https://user-images.githubusercontent.com/14224149/87602469-55631500-c6f7-11ea-9fcf-05c8f89007fd.png)
 
-TODO    Since both DrawSvg and the Node-RED dashboard cannot access this local path, this node will automatically convert the image to a base64 encoded URL.  That way DrawSvg and the dashboard can both display the image, and in the flow file only the local path is being stored.  The disadvantage is that you must enter the path manually in the SVG Source tab sheet.
+   Note that the DrawSvg service can display the local images via a little hack to we have used in the integration: when the DrawSvg editor is opened via the blue button on the node's config screen, the local path will be converted automatically to a base64 encoded URL (similar to option 3).  This means that the image is stored inside the SVG, so DrawSvg can show it.  Once DrawSvg is closed, the base64 encoded URL will be replaced again automatically by the local image path.  Like this:
+
+
 
 
 
