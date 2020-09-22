@@ -31,7 +31,7 @@ There are 3 ways to apply a CSS style to an element:
 
 Since inline CSS is used in most examples in this Github repository, this will not be described here further.
 And the external CSS styles can be used very similar as internal CSS styles.  However much more extra setup is required in Node-RED, which is outside the scope of this SVG node tutorial ...
-Therefore the example flow below will demonstrate the use of the internal CSS style:
+Therefore the example flow below will demonstrate the use of the internal CSS style, more specific how to apply internal styles dynamically (by changing the class of an SVG element):
 
 This is the end of Node-RED ...
 
