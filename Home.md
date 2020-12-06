@@ -10,3 +10,4 @@ Step-by-step tutorials:
 + [Create a reusable definition (like a LED)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Create-a-reusable-definition-(like-a-LED))
 + [Add an image to an SVG drawing](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Add-an-image-to-an-SVG-drawing)
 + [Apply internal CSS style(sheet)s](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Apply-internal-CSS-styles)
++ [Troubleshooting JS event handlers](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Troubleshooting-JS-event-handlers)
