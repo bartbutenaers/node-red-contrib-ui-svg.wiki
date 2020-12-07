@@ -12,3 +12,4 @@ Step-by-step tutorials:
 + [Apply internal CSS style(sheet)s](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Apply-internal-CSS-styles)
 + [Troubleshooting JS event handlers](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Troubleshooting-JS-event-handlers)
 + [Manipulate the viewbox](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Manipulate-the-viewbox)
++ [Managing multiple floors](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Managing-multiple-floors)
