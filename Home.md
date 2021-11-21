@@ -13,3 +13,4 @@ Step-by-step tutorials:
 + [Troubleshooting JS event handlers](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Troubleshooting-JS-event-handlers)
 + [Manipulate the viewbox](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Manipulate-the-viewbox)
 + [Managing multiple floors](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Managing-multiple-floors)
++ [Enlarge the clickable area of a light bulb icon](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Enlarge-clickable-area)
