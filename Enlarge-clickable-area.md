@@ -1,5 +1,8 @@
 Sometimes it is useful to enlarge the clickable area of an SVG shape.  For example when a floorplan contains rather small clickable icons, it is hard to touch them at once.
 
+[Fitt´s law](
+https://en.m.wikipedia.org/wiki/Fitts%27s_law) states *"the larger and closer the touch or click target is, the less time it will require the user to interact with it"*...
+
 This tutorial explains how to workaround this, ***by adding a clickable transparent circle on top of the SVG shape***.  The center of the transparent circle should match the center of the SVG shape, to make sure the clickable area has the same size on all different sides of the SVG shape.
 
 For example let's enlarge the clickable area of a FontAwesome light bulb icon:
