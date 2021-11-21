@@ -4,7 +4,7 @@ This tutorial explains how to workaround this, ***by adding a clickable transpar
 
 For example let's enlarge the clickable area of a FontAwesome light bulb icon:
 
-1. Put a larger circle on top of the icon:
+1. Put a larger (transparent) circle on top of the icon:
 
    ```
    <svg x="0" y="0" height="100" viewBox="0 0 100 100" width="100" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
