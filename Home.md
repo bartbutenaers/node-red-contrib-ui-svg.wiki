@@ -15,3 +15,4 @@ Step-by-step tutorials:
 + [Managing multiple floors](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Managing-multiple-floors)
 + [Enlarge the clickable area of a light bulb icon](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Enlarge-the-clickable-area-of-a-shape)
 + [Create a client side timer in Javascript (and store it in the $scope)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Using-timers-in-Js-events-(store-on-the-$scope))
++ [Use non SVG html elements (as foreign elements)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Use-non-SVG-html-elements-(as-foreign-elements))
