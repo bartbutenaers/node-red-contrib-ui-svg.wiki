@@ -21,4 +21,5 @@ Step-by-step tutorials:
 + [Create an electronic switch (by toggling the visibility of two separate groups)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Create-electronic-switch-(by-toggling-the-visibility-of-two-separate-groups))
 +[Using timers in Js events (store on the $scope)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Using-timers-in-Js-events-(store-on-the-$scope))
 + [Partially filled shape (based on gradients)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Partially-filled-shape-(based-on-gradients))
++ [Fill a shape with a pattern (to create shutter effect)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Fill-a-shape-with-a-pattern-(to-create-shutter-effect))
 + [Chaining animations](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Chaining-animations)
