@@ -26,9 +26,9 @@ In the following example we create a linear gradient that goes from yellow to re
 
 By applying the gradient to the rectangle (via the fill url), we will get something like this:
 
-![image](https://user-images.githubusercontent.com/14224149/166166469-a73e0159-f7d2-4e29-b828-a5f48232feb0.png)
+![image](https://user-images.githubusercontent.com/14224149/166186981-1836d1bf-8359-42eb-a30b-0f7a77f50f1a.png)
 
-Via the x1/y1/x2/y2 we can specify to which directions these percentages are related.  In this case 0% in the X-direction means the left side and 100% means the right side, so we change the color from left to right.
+Via the x1/y1/x2/y2 we can specify to which directions these percentages are related.  In this case 0% means the left side and 100% means the right side, so we change the color from left to right.  Since y1 does not differ from y2, there is only a color change in the X direction...
 
 ## Create a partial filled shape
 
@@ -50,7 +50,7 @@ Via the x1/y1/x2/y2 we can specify to which directions these percentages are rel
       </linearGradient>
    </defs>
    ```
-   Via x1/y1/x2/y2 we specify that the 0% in the Y-direction is at the bottom and 100% is at the top, which means we will fill the shape with the gradient from bottom to top.  And we will use the blue color at the bottom (for the fluid), and the white color at the top (for the empty area above the fluid).
+   Via x1/y1/x2/y2 we specify that the 0% is at the bottom and 100% is at the top, which means we will fill the shape with the gradient from bottom to top.  And we will use the blue color at the bottom (for the fluid), and the white color at the top (for the empty area above the fluid).
 
    Note that we have 4 different stop colors, instead of 2 colors.  Indeed we don't want to have a smooth transition from blue to white.  Instead this code snippet shows a blue color from 0% to 50%, and then white from 50% to 100%.  Which means we will get an ***abrupt color change*** at 50%.
 
