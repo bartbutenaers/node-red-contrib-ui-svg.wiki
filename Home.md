@@ -24,3 +24,4 @@ Step-by-step tutorials:
 + [Partially filled shape (based on gradients)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Partially-filled-shape-(based-on-gradients))
 + [Fill a shape with a pattern (to create shutter effect)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Fill-a-shape-with-a-pattern-(to-create-shutter-effect))
 + [Chaining animations](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Chaining-animations)
++ [Display partially filled shapes (like liquid)](https://github.com/bartbutenaers/node-red-contrib-ui-svg/wiki/Display-partially-filled-shapes-(like-liquid))
