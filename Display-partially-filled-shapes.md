@@ -53,6 +53,8 @@ Such a linear gradient can be used to partially fill any SVG shape.  The followi
 ```
 ![svg_fill_path](https://github.com/bartbutenaers/node-red-contrib-ui-svg/assets/14224149/38a5c191-641f-4cd7-b77a-39991a33bbc7)
 
+Note: The SVG icon used in this demo is from [onlinewebfonts](https://www.onlinewebfonts.com/icon) licensed by CC BY 4.0
+
 # Fill direction - horizontally
 
 As explained above the (x1,y1) and (x2,y2) values can be used to specify the gradient direction, i.e. in which direction the shape is being filled with the gradient.
